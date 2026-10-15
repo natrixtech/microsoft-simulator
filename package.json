@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build --base-href ./",
-    "build:word": "ng build --base-href ./",
+    "start": "node init && ng serve",
+    "build": "node init && ng build --base-href ./",
+    "build:word": "node init && ng build --base-href ./",
     "watch": "ng build --watch --configuration development"
   },
   "private": true,
@@ -19,6 +19,7 @@
     "@angular/platform-browser-dynamic": "^16.2.12",
     "@angular/router": "^16.2.12",
     "canvas-confetti": "^1.9.4",
+    "node-fetch": "^3.3.2",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.13.3"
