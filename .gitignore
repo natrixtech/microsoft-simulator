@@ -15,8 +15,6 @@ yarn-error.log
 /.angular/cache
 
 # Environment & credentials
-.env
-.env.*
 *.log
 
 # IDE & Editor files
@@ -27,7 +25,6 @@ yarn-error.log
 *.launch
 .settings/
 *.sublime-workspace
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -43,3 +40,4 @@ Thumbs.db
 .gemini/
 RULES.md
 vercel.json
+config.bat
